@@ -120,6 +120,13 @@ const FormNoticeBlock = compose(
         ),
     });
 
+    const preventLinkNavigation = (event) => {
+        // Notice HTML may contain links that would navigate the editor canvas.
+        if (event.target.closest?.('a[href]')) {
+            event.preventDefault();
+        }
+    };
+
     return (
         <>
             <CopyElementToolbar {...props} />
@@ -159,7 +166,11 @@ const FormNoticeBlock = compose(
                         </div>
                     )}
 
-                    <div className="guten-form-notice-content">
+                    <div
+                        className="guten-form-notice-content"
+                        onClick={preventLinkNavigation}
+                        onAuxClick={preventLinkNavigation}
+                    >
                         {messageSource === 'custom' ? (
                             <RichText
                                 tagName="div"
