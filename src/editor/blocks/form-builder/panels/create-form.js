@@ -25,7 +25,7 @@ export const CreateForm = (props) => {
     const [isEditing, setIsEditing] = useState(false);
     const [isDeleteModalOpen, setIsDeleteModalOpen] = useState(false);
     const [values, setValues] = useState({
-        title: 'Form Action',
+        title: __('Form Action', 'gutenverse-form'),
         integrations: {
             useDashboardSettings: false,
             use_dashboard_settings: false,
@@ -189,7 +189,7 @@ export const CreateForm = (props) => {
             null
         );
         setValues({
-            title: 'Form Action',
+            title: __('Form Action', 'gutenverse-form'),
             integrations: {
                 useDashboardSettings: false,
                 use_dashboard_settings: false,

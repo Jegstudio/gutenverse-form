@@ -2,6 +2,7 @@
 	"apiVersion": 3,
 	"class_callback": "\\Gutenverse_Form\\Block\\Form_Builder",
 	"name": "gutenverse/form-builder",
+	"textdomain": "gutenverse-form",
 	"title": "Form Builder",
 	"description": "Build a flexible form with many field choices.",
 	"category": "gutenverse-structure",

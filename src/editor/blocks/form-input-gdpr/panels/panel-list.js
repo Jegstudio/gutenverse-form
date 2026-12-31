@@ -124,7 +124,7 @@ export const panelList = () => {
             tabRole: TabSetting
         },
         {
-            title: __('Condition', 'gutenverse'),
+            title: __('Condition', 'gutenverse-form'),
             panelArray: conditionPanel,
             initialOpen: false,
             pro: true

@@ -10,7 +10,7 @@ import { u } from 'gutenverse-core/components';
 const CreateForm = () => {
     const [open, setOpen] = useState(false);
     const [values, setValues] = useState({
-        title: 'Form Action',
+        title: __('Form Action', 'gutenverse-form'),
         integrations: {
             useDashboardSettings: false,
             use_dashboard_settings: false,

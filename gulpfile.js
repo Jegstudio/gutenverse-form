@@ -151,9 +151,9 @@ gulp.task('copy-framework', function () {
 
 gulp.task('replace-text-domain', function () {
     return gulp
-        .src(['./release/gutenverse-form/lib/framework/**/*.js', './release/gutenverse-form/lib/framework/**/*.php'])
+        .src(['./release/gutenverse-form/lib/framework/**/*.js', './release/gutenverse-form/lib/framework/**/*.php', './release/gutenverse-form/lib/framework/**/block.json', './release/gutenverse-form/assets/js/**/*.js'], { base: './release/gutenverse-form' })
         .pipe(replace('--gctd--', 'gutenverse-form', { logs: { enabled: false } }))
-        .pipe(gulp.dest('./release/gutenverse-form/lib/framework/'));
+        .pipe(gulp.dest('./release/gutenverse-form/'));
 });
 
 gulp.task('release', gulp.series(

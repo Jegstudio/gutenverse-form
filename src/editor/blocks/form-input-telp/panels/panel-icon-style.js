@@ -90,11 +90,11 @@ export const panelIconStyle = (props) => {
             options: [
                 {
                     value: 'color',
-                    label: 'Color'
+                    label: __('Color', 'gutenverse-form')
                 },
                 {
                     value: 'gradient',
-                    label: 'Gradient'
+                    label: __('Gradient', 'gutenverse-form')
                 }
             ],
         },
@@ -104,15 +104,15 @@ export const panelIconStyle = (props) => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse-form')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse-form')
                 },
                 {
                     value: 'focus',
-                    label: 'Focus'
+                    label: __('Focus', 'gutenverse-form')
                 }
             ],
             onChange: ({ __iconHover }) => setSwitcher({ ...switcher, icon: __iconHover })

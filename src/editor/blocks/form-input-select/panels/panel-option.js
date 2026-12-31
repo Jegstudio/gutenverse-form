@@ -62,15 +62,15 @@ export const optionPanel = props => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse-form')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse-form')
                 },
                 {
                     value: 'selected',
-                    label: 'Selected'
+                    label: __('Selected', 'gutenverse-form')
                 },
             ],
             onChange: ({ __itemState }) => setSwitcher({ ...switcher, choicesState: __itemState })

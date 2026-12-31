@@ -152,6 +152,7 @@ class Frontend_Assets {
 					'strategy'  => 'defer',
 				)
 			);
+			wp_set_script_translations( 'gutenverse-form-frontend-' . $block . '-script', 'gutenverse-form', GUTENVERSE_FORM_LANG_DIR );
 		}
 	}
 

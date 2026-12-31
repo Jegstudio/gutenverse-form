@@ -36,11 +36,11 @@ export const loadSettings = () => {
                 subMenu: applyFilters('gutenverse.form.settings.submenu', [
                     {
                         id: 'form_settings',
-                        title: 'Form Settings'
+                        title: __('Form Settings', 'gutenverse-form')
                     },
                     {
                         id: 'form_integrations',
-                        title: 'Form Integrations',
+                        title: __('Form Integrations', 'gutenverse-form'),
                         pro: true,
                         withAccess: true
                     }

@@ -278,7 +278,7 @@ class Init {
 	 * Load text domain
 	 */
 	public function load_textdomain() {
-		load_plugin_textdomain( 'gutenverse-form', false, GUTENVERSE_FORM_LANG_DIR );
+		load_plugin_textdomain( 'gutenverse-form', false, dirname( plugin_basename( GUTENVERSE_FORM_FILE ) ) . '/languages' );
 	}
 
 	/**

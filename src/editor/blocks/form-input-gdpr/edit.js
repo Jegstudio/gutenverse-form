@@ -80,8 +80,8 @@ const FormInputGdprBlock = compose(
                     <RichTextComponent
                         {...props}
                         classNames={'gdpr-label'}
-                        aria-label={__('GDPR Agreement Label', 'gutenverse')}
-                        placeholder={__('GDPR Agreement Label', 'gutenverse')}
+                        aria-label={__('GDPR Agreement Label', 'gutenverse-form')}
+                        placeholder={__('GDPR Agreement Label', 'gutenverse-form')}
                         onChange={value => setAttributes({ gdprLabel: value })}
                         multiline={false}
                         contentAttribute={'gdprLabel'}

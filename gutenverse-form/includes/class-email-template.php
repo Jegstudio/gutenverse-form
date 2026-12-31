@@ -351,6 +351,7 @@ class Email_Template {
 					$asset['version'],
 					true
 				);
+				wp_set_script_translations( 'gutenverse-email-template', 'gutenverse-form', GUTENVERSE_FORM_LANG_DIR );
 
 				wp_localize_script(
 					'gutenverse-email-template',

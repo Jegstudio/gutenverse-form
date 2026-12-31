@@ -57,22 +57,22 @@ export const inputPanel = props => {
         },
         {
             id: 'textAlign',
-            label: __('Text Alignment', 'gutenverse'),
+            label: __('Text Alignment', 'gutenverse-form'),
             component: IconRadioControl,
             allowDeviceControl: true,
             options: [
                 {
-                    label: __('Align Left', 'gutenverse'),
+                    label: __('Align Left', 'gutenverse-form'),
                     value: 'left',
                     icon: <AlignLeft />,
                 },
                 {
-                    label: __('Align Center', 'gutenverse'),
+                    label: __('Align Center', 'gutenverse-form'),
                     value: 'center',
                     icon: <AlignCenter />,
                 },
                 {
-                    label: __('Align Right', 'gutenverse'),
+                    label: __('Align Right', 'gutenverse-form'),
                     value: 'right',
                     icon: <AlignRight />,
                 },
@@ -108,15 +108,15 @@ export const inputPanel = props => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse-form')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse-form')
                 },
                 {
                     value: 'focus',
-                    label: 'Focus'
+                    label: __('Focus', 'gutenverse-form')
                 }
             ],
             onChange: ({ __itemState }) => setSwitcher({ ...switcher, inputState: __itemState })
@@ -290,11 +290,11 @@ export const inputPanel = props => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse-form')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse-form')
                 }
             ],
             onChange: ({ __inputAreaHover }) => setSwitcher({ ...switcher, inputAreaHover: __inputAreaHover })

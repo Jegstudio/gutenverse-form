@@ -16,20 +16,20 @@ export const panelIconStyle = (props) => {
 		{
             id: 'submenuSplitter1',
             component: HeadingControl,
-            label: __("Notice Status (Preview)", "gutenverse-form"),
+            label: __("Notice Status (Preview)", 'gutenverse-form'),
         },
 		{
             id: "__noticeStatusState",
             component: SwitchControl,
-            description: __("Frontend status is set automatically after submission.", "gutenverse-form"),
+            description: __("Frontend status is set automatically after submission.", 'gutenverse-form'),
 			options: [
 				{
 					value: "success",
-					label: __("Success", "gutenverse-form"),
+					label: __("Success", 'gutenverse-form'),
 				},
 				{
 					value: "error",
-					label: __("Error", "gutenverse-form"),
+					label: __("Error", 'gutenverse-form'),
 				},
 			],
 			onChange: ({ __noticeStatusState }) => {
@@ -45,7 +45,7 @@ export const panelIconStyle = (props) => {
 				noticeStatus === "success"
 					? "iconColorSuccess"
 					: "iconColorError",
-			label: noticeStatus === "success" ? __("Success Icon Color", "gutenverse-form") : __("Error Icon Color", "gutenverse-form"),
+			label: noticeStatus === "success" ? __("Success Icon Color", 'gutenverse-form') : __("Error Icon Color", 'gutenverse-form'),
 			component: ColorControl,
 			liveStyle: [
 				{
@@ -69,7 +69,7 @@ export const panelIconStyle = (props) => {
 				noticeStatus === "success"
 					? "iconSizeSuccess"
 					: "iconSizeError",
-			label: noticeStatus === "success" ? __("Success Icon Size", "gutenverse-form") : __("Error Icon Size", "gutenverse-form"),
+			label: noticeStatus === "success" ? __("Success Icon Size", 'gutenverse-form') : __("Error Icon Size", 'gutenverse-form'),
 			component: RangeControl,
 			allowDeviceControl: true,
 			min: 1,
@@ -103,7 +103,7 @@ export const panelIconStyle = (props) => {
 				noticeStatus === "success"
 					? "iconBackgroundSuccess"
 					: "iconBackgroundError",
-			label: noticeStatus === "success" ? __("Success Icon Background", "gutenverse-form") : __("Error Icon Background", "gutenverse-form"),
+			label: noticeStatus === "success" ? __("Success Icon Background", 'gutenverse-form') : __("Error Icon Background", 'gutenverse-form'),
 			component: BackgroundControl,
             options: ["default", "gradient"],
 			liveStyle: [
@@ -122,7 +122,7 @@ export const panelIconStyle = (props) => {
 				noticeStatus === "success"
 					? "iconBorderSuccess"
 					: "iconBorderError",
-			label: noticeStatus === "success" ? __("Success Icon Border", "gutenverse-form") : __("Error Icon Border", "gutenverse-form"),
+			label: noticeStatus === "success" ? __("Success Icon Border", 'gutenverse-form') : __("Error Icon Border", 'gutenverse-form'),
 			component: BorderResponsiveControl,
 			allowDeviceControl: true,
 		},
@@ -131,7 +131,7 @@ export const panelIconStyle = (props) => {
 				noticeStatus === "success"
 					? "iconPaddingSuccess"
 					: "iconPaddingError",
-			label: noticeStatus === "success" ? __("Success Icon Padding", "gutenverse-form") : __("Error Icon Padding", "gutenverse-form"),
+			label: noticeStatus === "success" ? __("Success Icon Padding", 'gutenverse-form') : __("Error Icon Padding", 'gutenverse-form'),
 			component: DimensionControl,
 			position: ["top", "right", "bottom", "left"],
 			allowDeviceControl: true,

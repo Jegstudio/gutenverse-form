@@ -14,20 +14,20 @@ export const panelContentStyle = (props) => {
         {
             id: 'submenuSplitter1',
             component: HeadingControl,
-            label: __("Notice Status (Preview)", "gutenverse-form"),
+            label: __("Notice Status (Preview)", 'gutenverse-form'),
         },
 		{
             id: "__noticeStatusState",
             component: SwitchControl,
-            description: __("Frontend status is set automatically after submission.", "gutenverse-form"),
+            description: __("Frontend status is set automatically after submission.", 'gutenverse-form'),
 			options: [
 				{
 					value: "success",
-					label: __("Success", "gutenverse-form"),
+					label: __("Success", 'gutenverse-form'),
 				},
 				{
 					value: "error",
-					label: __("Error", "gutenverse-form"),
+					label: __("Error", 'gutenverse-form'),
 				},
 			],
 			onChange: ({ __noticeStatusState }) => {
@@ -43,7 +43,7 @@ export const panelContentStyle = (props) => {
 				noticeStatus === "success"
 					? "textColorSuccess"
 					: "textColorError",
-			label: noticeStatus === "success" ? __("Success Text Color", "gutenverse-form") : __("Error Text Color", "gutenverse-form"),
+			label: noticeStatus === "success" ? __("Success Text Color", 'gutenverse-form') : __("Error Text Color", 'gutenverse-form'),
 			component: ColorControl,
 			liveStyle: [
 				{
@@ -67,7 +67,7 @@ export const panelContentStyle = (props) => {
 				noticeStatus === "success"
 					? "typographySuccess"
 					: "typographyError",
-			label: noticeStatus === "success" ? __("Success Typography", "gutenverse-form") : __("Error Typography", "gutenverse-form"),
+			label: noticeStatus === "success" ? __("Success Typography", 'gutenverse-form') : __("Error Typography", 'gutenverse-form'),
 			component: TypographyControl,
 		},
 		{
@@ -75,7 +75,7 @@ export const panelContentStyle = (props) => {
 				noticeStatus === "success"
 					? "contentMarginSuccess"
 					: "contentMarginError",
-			label: noticeStatus === "success" ? __("Success Content Margin", "gutenverse-form") : __("Error Content Margin", "gutenverse-form"),
+			label: noticeStatus === "success" ? __("Success Content Margin", 'gutenverse-form') : __("Error Content Margin", 'gutenverse-form'),
 			component: DimensionControl,
 			position: ["top", "right", "bottom", "left"],
 			allowDeviceControl: true,

@@ -1,3 +1,4 @@
+import { __ } from '@wordpress/i18n';
 import { BackgroundControl, SwitchControl } from 'gutenverse-core/controls';
 
 export const buttonBackgroundPanel = (props) => {
@@ -16,11 +17,11 @@ export const buttonBackgroundPanel = (props) => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse-form')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse-form')
                 }
             ],
             onChange: ({ __buttonBgHover }) => setSwitcher({ ...switcher, buttonBg: __buttonBgHover })

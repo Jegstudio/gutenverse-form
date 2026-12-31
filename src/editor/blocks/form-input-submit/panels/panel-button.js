@@ -226,7 +226,7 @@ export const buttonPanel = (props) => {
         },
         {
             id: 'iconLineHeight',
-            label: __('Remove Icon Line Height', 'gutenverse'),
+            label: __('Remove Icon Line Height', 'gutenverse-form'),
             component: CheckboxControl,
         },
     ];

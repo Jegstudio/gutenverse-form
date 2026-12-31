@@ -258,8 +258,8 @@ class Blocks {
 	 * @return array
 	 */
 	public function block_category( $categories ) {
-		$categories['gutenverse-structure'] = __( 'Gutenverse Wrapper', 'gutenverse' );
-		$categories['gutenverse-form']      = __( 'Gutenverse Form', 'gutenverse' );
+		$categories['gutenverse-structure'] = __( 'Gutenverse Wrapper', 'gutenverse-form' );
+		$categories['gutenverse-form']      = __( 'Gutenverse Form', 'gutenverse-form' );
 
 		return $categories;
 	}

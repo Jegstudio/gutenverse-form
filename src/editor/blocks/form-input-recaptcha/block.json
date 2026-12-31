@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/form-input-recaptcha",
+	"textdomain": "gutenverse-form",
 	"class_callback": "\\Gutenverse_Form\\Block\\Form_Input_Recaptcha",
 	"title": "reCAPTCHA",
 	"description": "Gutenverse Input reCAPTCHA",

@@ -22,11 +22,11 @@ export const panelIcon = (props) => {
             options: [
                 {
                     value: 'left',
-                    label: 'Left'
+                    label: __('Left', 'gutenverse-form')
                 },
                 {
                     value: 'right',
-                    label: 'Right'
+                    label: __('Right', 'gutenverse-form')
                 },
             ],
         },
@@ -38,25 +38,25 @@ export const panelIcon = (props) => {
             options: [
                 {
                     value: 'none',
-                    label: 'None'
+                    label: __('None', 'gutenverse-form')
                 },
                 {
                     value: 'icon',
-                    label: 'Icon'
+                    label: __('Icon', 'gutenverse-form')
                 },
                 {
                     value: 'image',
-                    label: 'Image'
+                    label: __('Image', 'gutenverse-form')
                 },
                 {
                     value: 'svg',
-                    label: 'SVG'
+                    label: __('SVG', 'gutenverse-form')
                 },
             ],
         },
         {
             id: 'icon',
-            label: __('Icon', 'gutenverse'),
+            label: __('Icon', 'gutenverse-form'),
             component: IconSVGControl,
             show: iconType && ['icon', 'svg'].includes(iconType) && useIcon,
         },

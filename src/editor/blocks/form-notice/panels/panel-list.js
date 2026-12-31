@@ -21,25 +21,25 @@ import { panelContainerStyle } from "./panel-container-style";
 export const panelList = () => {
 	return [
 		{
-			title: __("Notice Settings", "gutenverse-form"),
+			title: __("Notice Settings", 'gutenverse-form'),
 			panelArray: panelSettings,
 			initialOpen: true,
 			tabRole: TabSetting,
 		},
 		{
-			title: __("Display", "gutenverse-form"),
+			title: __("Display", 'gutenverse-form'),
 			panelArray: responsivePanel,
 			initialOpen: false,
 			tabRole: TabSetting,
 		},
 		{
-			title: __("Positioning", "gutenverse-form"),
+			title: __("Positioning", 'gutenverse-form'),
 			panelArray: positioningPanel,
 			initialOpen: false,
 			tabRole: TabSetting,
 		},
 		{
-			title: __("Animation Effects", "gutenverse-form"),
+			title: __("Animation Effects", 'gutenverse-form'),
 			panelArray: (props) =>
 				animationPanel({
 					...props,
@@ -49,7 +49,7 @@ export const panelList = () => {
 			tabRole: TabSetting,
 		},
 		{
-			title: __("Spacing", "gutenverse-form"),
+			title: __("Spacing", 'gutenverse-form'),
 			panelArray: (props) =>
 				advancePanel({
 					...props,
@@ -59,31 +59,31 @@ export const panelList = () => {
 			tabRole: TabSetting,
 		},
 		{
-			title: __("Container Style", "gutenverse-form"),
+			title: __("Container Style", 'gutenverse-form'),
 			initialOpen: false,
 			tabRole: TabStyle,
 			panelArray: panelContainerStyle,
 		},
 		{
-			title: __("Icon Style", "gutenverse-form"),
+			title: __("Icon Style", 'gutenverse-form'),
 			panelArray: panelIconStyle,
 			initialOpen: false,
 			tabRole: TabStyle,
 		},
 		{
-			title: __("Content Style", "gutenverse-form"),
+			title: __("Content Style", 'gutenverse-form'),
 			panelArray: panelContentStyle,
 			initialOpen: false,
 			tabRole: TabStyle,
 		},
 		{
-			title: __("Transform", "gutenverse-form"),
+			title: __("Transform", 'gutenverse-form'),
 			panelArray: transformPanel,
 			initialOpen: false,
 			pro: true,
 		},
 		{
-			title: __("Condition", "gutenverse"),
+			title: __("Condition", 'gutenverse-form'),
 			panelArray: conditionPanel,
 			initialOpen: false,
 			pro: true,

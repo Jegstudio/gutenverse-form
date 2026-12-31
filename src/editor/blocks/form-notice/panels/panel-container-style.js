@@ -14,20 +14,20 @@ export const panelContainerStyle = (props) => {
         {
             id: 'submenuSplitter1',
             component: HeadingControl,
-            label: __("Notice Status (Preview)", "gutenverse-form"),
+            label: __("Notice Status (Preview)", 'gutenverse-form'),
         },
 		{
             id: "__noticeStatusState",
             component: SwitchControl,
-            description: __("Frontend status is set automatically after submission.", "gutenverse-form"),
+            description: __("Frontend status is set automatically after submission.", 'gutenverse-form'),
             options: [
                 {
                     value: "success",
-                    label: __("Success", "gutenverse-form"),
+                    label: __("Success", 'gutenverse-form'),
                 },
                 {
                     value: "error",
-                    label: __("Error", "gutenverse-form"),
+                    label: __("Error", 'gutenverse-form'),
                 },
             ],
             onChange: ({ __noticeStatusState }) => {
@@ -43,7 +43,7 @@ export const panelContainerStyle = (props) => {
 				noticeStatus === "success"
 					? "backgroundSuccess"
 					: "backgroundError",
-			label: noticeStatus === "success" ? __("Success Background", "gutenverse-form") : __("Error Background", "gutenverse-form"),
+			label: noticeStatus === "success" ? __("Success Background", 'gutenverse-form') : __("Error Background", 'gutenverse-form'),
 			component: BackgroundControl,
 			options: ["default", "gradient"],
 			liveStyle: [
@@ -62,13 +62,13 @@ export const panelContainerStyle = (props) => {
 				noticeStatus === "success"
 					? "borderResponsiveSuccess"
 					: "borderResponsiveError",
-			label: noticeStatus === "success" ? __("Success Border", "gutenverse-form") : __("Error Border", "gutenverse-form"),
+			label: noticeStatus === "success" ? __("Success Border", 'gutenverse-form') : __("Error Border", 'gutenverse-form'),
 			component: BorderResponsiveControl,
 			allowDeviceControl: true,
 		},
 		{
 			id: noticeStatus === "success" ? "paddingSuccess" : "paddingError",
-			label: noticeStatus === "success" ? __("Success Padding", "gutenverse-form") : __("Error Padding", "gutenverse-form"),
+			label: noticeStatus === "success" ? __("Success Padding", 'gutenverse-form') : __("Error Padding", 'gutenverse-form'),
 			component: DimensionControl,
 			position: ["top", "right", "bottom", "left"],
 			allowDeviceControl: true,
@@ -80,7 +80,7 @@ export const panelContainerStyle = (props) => {
 		},
 		{
 			id: noticeStatus === "success" ? "marginSuccess" : "marginError",
-			label: noticeStatus === "success" ? __("Success Margin", "gutenverse-form") : __("Error Margin", "gutenverse-form"),
+			label: noticeStatus === "success" ? __("Success Margin", 'gutenverse-form') : __("Error Margin", 'gutenverse-form'),
 			component: DimensionControl,
 			position: ["top", "right", "bottom", "left"],
 			allowDeviceControl: true,

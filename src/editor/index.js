@@ -1,6 +1,7 @@
+import { __ } from '@wordpress/i18n';
 import { getBlockType, registerBlockType } from '@wordpress/blocks';
 import { isBlockActive } from 'gutenverse-core/helper';
-import { updateBlockList } from 'gutenverse-core/editor-helper';
+import { getBlockRegistrationSettings, updateBlockList } from 'gutenverse-core/editor-helper';
 import { addFilter } from '@wordpress/hooks';
 import { IconFormCalculationSVG, IconFormImageRadioSVG, IconFormMobileSVG, IconFormPaymentSVG, IconFormStepperNavigationButtonSVG, IconFormStepperSVG, IconMultiGroupSelectSVG } from '../assets/icon';
 import { plainGeneratorFormFunction } from './styling/generate-css';
@@ -13,7 +14,7 @@ addFilter(
         return [
             {
                 name: 'gutenverse/form-input-calculation',
-                title: 'Calculation Input',
+                title: __('Calculation Input', 'gutenverse-form'),
                 category: 'gutenverse-form',
                 icon: <IconFormCalculationSVG />,
                 pro: true,
@@ -23,7 +24,7 @@ addFilter(
             },
             {
                 name: 'gutenverse/form-input-image-radio',
-                title: 'Image Radio',
+                title: __('Image Radio', 'gutenverse-form'),
                 category: 'gutenverse-form',
                 icon: <IconFormImageRadioSVG />,
                 pro: true,
@@ -33,7 +34,7 @@ addFilter(
             },
             {
                 name: 'gutenverse/form-input-payment',
-                title: 'Payment',
+                title: __('Payment', 'gutenverse-form'),
                 category: 'gutenverse-form',
                 icon: <IconFormPaymentSVG />,
                 pro: true,
@@ -43,7 +44,7 @@ addFilter(
             },
             {
                 name: 'gutenverse/form-stepper-navigation',
-                title: 'Stepper Navigation Button',
+                title: __('Stepper Navigation Button', 'gutenverse-form'),
                 category: 'gutenverse-form',
                 icon: <IconFormStepperNavigationButtonSVG />,
                 pro: true,
@@ -53,7 +54,7 @@ addFilter(
             },
             {
                 name: 'gutenverse/form-stepper',
-                title: 'Form Stepper',
+                title: __('Form Stepper', 'gutenverse-form'),
                 category: 'gutenverse-form',
                 icon: <IconFormStepperSVG />,
                 pro: true,
@@ -63,7 +64,7 @@ addFilter(
             },
             {
                 name: 'gutenverse/form-input-multi-group-select',
-                title: 'Multi Group Select',
+                title: __('Multi Group Select', 'gutenverse-form'),
                 category: 'gutenverse-form',
                 icon: <IconMultiGroupSelectSVG />,
                 pro: true,
@@ -73,7 +74,7 @@ addFilter(
             },
             {
                 name: 'gutenverse/form-input-mobile',
-                title: 'Mobile Input',
+                title: __('Mobile Input', 'gutenverse-form'),
                 category: 'gutenverse-form',
                 icon: <IconFormMobileSVG />,
                 pro: true,
@@ -83,7 +84,7 @@ addFilter(
             },
             {
                 name: 'gutenverse/form-input-file',
-                title: 'File Input',
+                title: __('File Input', 'gutenverse-form'),
                 category: 'gutenverse-form',
                 icon: <IconFormMobileSVG />,
                 pro: true,
@@ -110,7 +111,7 @@ const registerBlocks = () => {
         name && updateBlockList({ name, settings, metadata });
 
         if (window?.GutenverseConfig && name && !getBlockType(name) && isBlockActive(name)) {
-            registerBlockType(name, {
+            registerBlockType(name, getBlockRegistrationSettings?.(name, settings, metadata) ?? {
                 ...settings,
                 ...metadata
             });

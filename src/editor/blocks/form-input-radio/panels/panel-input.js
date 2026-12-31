@@ -130,11 +130,11 @@ export const inputPanel = props => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse-form')
                 },
                 {
                     value: 'active',
-                    label: 'Active'
+                    label: __('Active', 'gutenverse-form')
                 },
             ],
             onChange: ({ __itemState }) => setSwitcher({ ...switcher, inputState: __itemState })

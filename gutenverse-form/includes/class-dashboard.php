@@ -38,6 +38,7 @@ class Dashboard {
 			GUTENVERSE_FORM_VERSION,
 			true
 		);
+		wp_set_script_translations( 'gutenverse-form-blocks', 'gutenverse-form', GUTENVERSE_FORM_LANG_DIR );
 
 		$include = ( include GUTENVERSE_FORM_DIR . '/lib/dependencies/dashboard.asset.php' )['dependencies'];
 
@@ -48,6 +49,7 @@ class Dashboard {
 			GUTENVERSE_FORM_VERSION,
 			true
 		);
+		wp_set_script_translations( 'gutenverse-form-dashboard', 'gutenverse-form', GUTENVERSE_FORM_LANG_DIR );
 
 		wp_enqueue_style(
 			'gutenverse-form-dashboard',

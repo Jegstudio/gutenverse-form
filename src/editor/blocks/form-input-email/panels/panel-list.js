@@ -20,13 +20,13 @@ export const panelList = () => {
             tabRole: TabSetting,
         },
         {
-            title: __("Input Value", "gutenverse-form"),
+            title: __("Input Value", 'gutenverse-form'),
             panelArray: inputValuePanel,
             initialOpen: false,
             tabRole: TabSetting,
         },
         {
-            title: __('Icon', 'gutenverse'),
+            title: __('Icon', 'gutenverse-form'),
             initialOpen: false,
             panelArray: panelIcon,
             tabRole: TabSetting
@@ -62,7 +62,7 @@ export const panelList = () => {
             tabRole: TabStyle,
         },
         {
-            title: __('Icon Style', 'gutenverse'),
+            title: __('Icon Style', 'gutenverse-form'),
             initialOpen: false,
             panelArray: panelIconStyle,
             tabRole: TabStyle
@@ -137,7 +137,7 @@ export const panelList = () => {
             tabRole: TabSetting
         },
         {
-            title: __('Condition', 'gutenverse'),
+            title: __('Condition', 'gutenverse-form'),
             panelArray: conditionPanel,
             initialOpen: false,
             pro: true
